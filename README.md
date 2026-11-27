@@ -1,78 +1,193 @@
 
-<!-- 
-  GitHub Profile README
-  Username: krish693
--->
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Krish Rauniyar</h1>
+# 👋 Hi, I'm Krish Rauniyar
 
-<h3 align="center">
-  Computer Science Engineering Student | Aspiring Software Engineer
-</h3>
+### Aspiring Software Engineer | Full Stack Development Enthusiast
 
-<p align="center">
-  🎓 B.Tech in Computer Science & Engineering
-  <br/>
-  📍 From Nepal | Currently based in Bhubaneswar, India
-</p>
+🎓 B.Tech in Computer Science & Engineering — KIIT University
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=367BF7&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;Full+Stack+Development+Enthusiast;Problem+Solver;Always+Learning+Something+New" alt="Typing SVG" />
-</p>
+📍 Nepal
 
-<p align="center">
-  <a href="https://github.com/krish693">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://github.com/krish693">
-    <img src="https://img.shields.io/badge/Follow-My%20Profile-blue?style=for-the-badge&logo=github" />
-  </a>
-</p>
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+Developer;Full+Stack+Development+Enthusiast;Problem+Solver;Backend+Development+Explorer;Building+Practical+Projects" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://github.com/krish693">
+  <img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/krish693/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:krishrauniyar43@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-I'm a Computer Science Engineering student passionate about technology, software development, and problem-solving.
+I'm a Computer Science student at KIIT University with a strong interest in software engineering, full-stack development, and problem-solving.
 
-I enjoy building projects, exploring new technologies, and continuously improving my programming and development skills.
+I enjoy building practical applications, exploring new technologies, and improving my programming skills through hands-on projects and coding challenges.
 
-- 🎓 Currently pursuing B.Tech in Computer Science & Engineering (7th Semester).
-- 💻 Interested in Full Stack Development and Software Engineering.
-- 🧠 Practicing Data Structures & Algorithms and strengthening problem-solving skills.
-- 🌱 Exploring modern web technologies, backend development, and AWS Cloud.
-- 🛠️ Love learning by building real-world projects.
-- 🎯 Goal: Become a skilled Software Engineer and work with a reputed multinational company.
+- 💻 Primarily work with Java and practice Data Structures & Algorithms.
+- 🌐 Interested in frontend and backend development.
+- 🧠 Enjoy solving complex programming problems and learning new concepts.
+- 🚀 Experienced in building projects involving AI, NLP, and computer vision.
+- 📚 Continuously improving my development and problem-solving skills.
+- 🎯 Aspiring to become a skilled Software Engineer.
 
 ---
 
-## 💻 Technical Skills
+<div align="center">
 
-### Programming & Problem Solving
+## 🛠️ Technical Skills
+
+### Programming Languages
+
 <p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/DSA-FF6F00?style=for-the-badge&logo=thealgorithms&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
 ### Frontend Development
+
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 </p>
 
 ### Backend Development
+
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
 </p>
 
-### Database & Tools
+### Databases
+
 <p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS%20Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
 </p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+</div>
+
+---
+
+## 💼 Experience
+
+### 🌐 Website Developer — IEEE CTSoc Society
+
+<sub>Remote | August 2025</sub>
+
+- Designed and developed the official society website with a responsive and user-friendly interface.
+- Implemented dynamic content management for events, announcements, and member updates.
+- Integrated REST APIs to fetch and display real-time data.
+- Optimized website performance and ensured cross-browser compatibility.
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🤖 AI Resume Analyzer</h3>
+
+An AI-powered resume analysis platform that extracts and analyzes resume content to provide ATS-focused insights.
+
+- Built using FastAPI and React.
+- Implemented NLP-based skill extraction using spaCy.
+- Developed keyword matching functionality.
+- Created a responsive UI using Tailwind CSS.
+
+<strong>Tech Stack:</strong>
+
+Python · FastAPI · React · spaCy · Tailwind CSS
+
+<br/>
+
+<a href="https://github.com/krish693/AI-resume-analyzer">
+  <img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>📸 AttendX – Face Recognition System</h3>
+
+A desktop-based attendance management system that automates student attendance through face recognition.
+
+- Implemented face recognition using OpenCV and LBPH.
+- Developed the desktop interface using Tkinter.
+- Integrated MySQL for student data management.
+- Automated attendance logging and report generation.
+
+<strong>Tech Stack:</strong>
+
+Python · Tkinter · OpenCV · LBPH · MySQL
+
+<br/>
+
+<a href="https://github.com/krish693/face_recognition_system">
+  <img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+| Achievement | Details |
+|:---|:---:|
+| 💻 LeetCode Rating | **1600+** |
+| 🧩 Coding Problems | **200+** |
+| ⭐ CodeChef | **1 Star** |
+| 🚀 Codeforces | **Newbie** |
+| 🎓 Academic Performance | **9.4 / 10 GPA** |
+
+</div>
+
+---
+
+## 📜 Certifications
+
+- Full Stack Development — ProPeers
+- ServiceNow Virtual Internship Program
+- AI for Sustainability Virtual Internship — IBM SkillsBuild × 1M1B
+- IBM Machine Learning Professional Certificate
 
 ---
 
@@ -81,49 +196,53 @@ I enjoy building projects, exploring new technologies, and continuously improvin
 - Advanced Data Structures & Algorithms
 - SQL and Database Management
 - React.js and Full Stack Development
-- Node.js and Express.js
-- FastAPI and Backend Development
+- Backend Development with Node.js and FastAPI
 - AWS Cloud Fundamentals
-
----
-
-## 🎯 My Goals
-
-- Build scalable and real-world software applications.
-- Strengthen problem-solving and development skills.
-- Gain practical industry experience.
-- Contribute to meaningful projects.
-- Grow as a Software Engineer in the technology industry.
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krish693&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krish693&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=krish693&theme=tokyonight&hide_border=true" width="65%" />
-</p>
+<a href="https://github.com/krish693">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=krish693&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+</a>
+
+<a href="https://github.com/krish693">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krish693&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</a>
+
+<br/>
+
+<a href="https://github.com/krish693">
+  <img width="80%" src="https://streak-stats.demolab.com?user=krish693&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</a>
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
-<p align="center">
-  <a href="https://github.com/krish693">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
----
+<a href="https://github.com/krish693">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<h3 align="center">
-  💡 "Consistency, curiosity, and continuous learning lead to growth."
-</h3>
+<a href="https://www.linkedin.com/in/krish693/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
-</p>
+<a href="mailto:krishrauniyar43@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<i>"Keep learning, keep building, and keep growing."</i>
+
+### Thanks for visiting my profile! 👋
+
+</div>
