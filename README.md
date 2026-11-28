@@ -10,7 +10,7 @@
 📍 Nepal
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+Developer;Full+Stack+Development+Enthusiast;Problem+Solver;Backend+Development+Explorer;Building+Practical+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Development+Enthusiast;Problem+Solver;Backend+Development+Explorer;Building+Practical+Projects" alt="Typing SVG" />
 </a>
 
 <br/>
