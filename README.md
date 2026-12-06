@@ -5,23 +5,17 @@
 
 ### Aspiring Software Engineer | Full Stack Development Enthusiast
 
-
 🎓 B.Tech in Computer Science & Engineering — KIIT University
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Development+Enthusiast;Problem+Solver;Backend+Development+Explorer;Building+Practical+Projects" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Development+Enthusiast;Problem+Solver;Backend+Development+Explorer;Building+Practical+Projects" alt="Typing SVG" />
 
 <br/>
 
-<a href="https://github.com/krish693">
-  <img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://krishh.me">
+  <img src="https://img.shields.io/badge/🌐_PORTFOLIO-7C3AED?style=for-the-badge" />
 </a>
 <a href="https://www.linkedin.com/in/krish693/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:krishrauniyar43@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
