@@ -216,26 +216,14 @@ Python · Tkinter · OpenCV · LBPH · MySQL
 
 ---
 
-## 🤝 Let's Connect
+---
 
 <div align="center">
 
-<a href="https://github.com/krish693">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+### 💜 Thanks for Stopping By!
 
-<a href="https://www.linkedin.com/in/krish693/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+*"Keep learning, keep building, and keep growing."*
 
-<a href="mailto:krishrauniyar43@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<i>"Keep learning, keep building, and keep growing."</i>
-
-### Thanks for visiting my profile! 👋
+**Always exploring. Always improving. 🚀**
 
 </div>
